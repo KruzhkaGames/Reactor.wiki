@@ -77,5 +77,5 @@ reactor.shutdown() # закрытие окна
 
 ## Полная документация
 * Гайд на создание моделей
-* Класс Reactor - решала <[https://github.com/KruzhkaGames/Reactor/Wiki/Базовый-класс-Reactor](https://github.com/KruzhkaGames/Reactor/wiki/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-Reactor)>
+* Класс Reactor - решала [https://github.com/KruzhkaGames/Reactor/Wiki/Базовый-класс-Reactor](https://github.com/KruzhkaGames/Reactor/wiki/%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BA%D0%BB%D0%B0%D1%81%D1%81-Reactor)
 * Подробнее о Реакторе
